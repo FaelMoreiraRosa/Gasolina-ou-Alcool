@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    justify-content: center;
+}
+
+.content {
+    margin: 3rem;
+    width: 40rem;
+    border: 1px solid black;
+    display: grid;
+    padding: 10px;
+    gap: 10px;
+}
+
+.content #titulo{
+    font-size: 25pt;
+    font-weight: 400;
+}
